@@ -13,7 +13,7 @@ enabled = True
 # 限制参与valid 测试的ip 数量
 ip_limit_count = 1500
 # 可用性检测域名
-host_name = download.docker.com
+host_name = docker.com
 # 使用user-agent
 user_agent = False
 # 可用性检测路径, 固定的, 取决于cloudflare
