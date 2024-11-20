@@ -78,4 +78,4 @@ avg_download_speed = 0
 # 是否执行快速测速开关
 fast_check = False
 # 获取到指定个优选ip 停止
-bt_ip_limit = 0```
+bt_ip_limit = 0
