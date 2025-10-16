@@ -57,12 +57,10 @@ max_loss = 100
 enabled = True
 # 限制参与速度测试的ip 数量
 ip_limit_count = 1000
-# 测试下载文件的域名
-host_name = download.docker.com
 # 使用user-agent
 user_agent = False
-# 测试下载文件的路径
-file_path = /linux/static/stable/x86_64/docker-27.2.1.tgz
+# 测试下载文件的url
+url = https://download.docker.com/linux/static/stable/x86_64/docker-27.2.1.tgz
 # 测试下载文件的重试次数
 max_retry = 10
 # retry, backoff_factor
