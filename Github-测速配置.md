@@ -57,12 +57,10 @@ max_loss = 100
 enabled = True
 # 限制参与速度测试的ip 数量
 ip_limit_count = 1000
-# 测试下载文件的域名
-host_name = codeload.github.com
 # 使用user-agent
 user_agent = True
-# 测试下载文件的路径
-file_path = /nxp-imx/linux-imx/zip/refs/tags/lf-6.1.55-2.2.2
+# 测试下载文件的url
+url = https://codeload.github.com/nxp-imx/linux-imx/zip/refs/tags/lf-6.1.55-2.2.2
 # 测试下载文件的重试次数
 max_retry = 10
 # retry, backoff_factor
